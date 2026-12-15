@@ -1,6 +1,6 @@
 # Thendral Organics – Organic Products Website
 
-**Student Name:** Sivani S.  
+**Student Name:** Sivani S  
 **Register Number:** 421625622048  
 **College:** Mailam Engineering College, Villupuram  
 **Department:** Master of Computer Applications (MCA)  
